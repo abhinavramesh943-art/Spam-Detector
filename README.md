@@ -72,13 +72,21 @@ https://share.google/x5NapphpmMTwLAR8b
 Requirements:-
 
   1)Pandas
+
   2)Numpy
+
   3)Matplotlib 
+
   4)re
+
   5)Scikit-learn 
+
   6)TF-IDF Vectorization
+
   7)Multinomial Naive Bayes
+
   8)Logistic Regression
+
 
 
 Conclusion:-
